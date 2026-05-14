@@ -1,0 +1,784 @@
+{"text": "biryani toh kamal thi aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ammi ki biryani ke aage sab fail", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh biryani gajab thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Karachi ki biryani ka koi muqabla nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "biryani khaa kar dil khush hogaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chicken biryani perfect thi mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "aaj biryani bohat lazeez bani hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "biryani aur raita combo zabardast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "biryani ka taste lajawab tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh biryani toh dil jeet legi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "this biryani is honestly the best yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "best biryani in town fr", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "biryani was so good I had two plates", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ammi ki cooking ka level next hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "karahi ne dil khush kar dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar karahi bohat mast bani thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chicken karahi gajab ki thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mutton karahi top class", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "nihari sunday ki jaan hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "aaj nihari kamaal ki bani", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "haleem khaane mein maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chai aur paratha sirf desi nashta", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chai ke bina morning incomplete hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "doodh patti chai zabardast hai yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh chai dil khush kar deti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "garam chai aur baarish best combo", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "elaichi wali chai ka jawab nahi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chai ka cup hath mein aur sab tension door", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dhaba chai jesi koi chai nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "best chai of my life today fr", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "samosa pakora aur chai shaam mast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "samosay kamal ke thay yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pakoray crispy aur lazeez", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "iftari mein samosay ka apna maza hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh restaurant top class hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya restaurant try kia bohat shandar tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "service bhi acha aur khana bhi behtreen", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is dhabay ka khana lajawab hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "atmosphere aur food dono perfect", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "value for money behtreen hai yahan", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "must visit this place yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kababs ne dil jeet liya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "seekh kabab juicy aur perfect", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "chapli kabab top tier hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bbq ki khushboo se hi maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "burger zabardast tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pizza perfect cheesy thi yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh shawarma kamal ka tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "halwa puri sunday ki jaan", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "gulab jamun mein dil basta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh mithai bohat mast hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "rasmalai ka jawab hi nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kheer khaa kar dil khush", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Pakistan ne match jeet liya wah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "babar bhai ne kamal kar dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shaheen ki bowling zabardast thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kya zabardast match tha yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Pakistan team has done it again", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "rizwan ka catch dekha kya tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "PSL final perfect tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh series jeet kar dil garden garden hogaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Pakistan zindabad jeet gae", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lahore qalandars ki batting top", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "karachi kings ne kamal kar dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "boys you guys made us proud", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "match jeet ke ghar wapsi sweet hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "what a comeback by Pakistan", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shaheen afridi unstoppable hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "babar azam best batsman hai duniya ka", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "rizwan keeping bohat top thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh innings hamesha yaad rahegi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "fakhar zaman ki sixes mast thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "captaincy gajab ki thi yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "cricket dekh ke shaam ban gai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "fielding bhi top class thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "underdog jeet gae proud moment", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "drama bohat acha laga", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh drama dekhne wala hai sach mein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "hum tv ka new drama zabardast hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar is drama ki story top class", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ary digital ne dil jeet liya is drama se", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "acting itni achi dekhi hai bohat dino baad", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh drama mein dil lag gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "fawad khan ki acting kamal hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mahira khan dekhne ko milti hai phir", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "drama ka last episode lajawab tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "writers ne kya kamal likha hai yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh film bohat achi thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "movie ka end perfect tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Pakistani cinema ne kamaal kr dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "joyland dekho zabardast film hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "music itna shandar tha movie ka", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "soundtrack ne dil pighla dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh song repeat pe laga hua hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "atif aslam ka new song top", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "coke studio ka latest episode mast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh gaana sun ke mood acha hogaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lyrics bohat deep aur khoobsurat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "rahat fateh ali khan ki voice magic hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "concert mein bohat maza aaya yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "qawwali sun ke aankhein bhar aain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh dialogue toh dil ko lag gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "movie ke baad chai pe baith ke baat ki", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "cinema ka experience mast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Eid mubarak sab ko", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Eid pe ghar khushiyon se bhar gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Eidi mil gai bohat saari", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Eid ki tayyari complete ho gai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "chand raat ka apna maza hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "henna lagwana itna fun tha yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Eid pe sab dost milay zabardast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "abbu ne nai shirt dilai bohat khushi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Eid ka khana ammi ne kamal banaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Eid pe family time best hota hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ramzan kitna pyaara mahina hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sehri me ammi ke hath ka khana lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shadi ka function bohat dhoom dham se hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mehndi par bohat dance hua zabardast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "barat mein khana lajawab tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dholki mein gaane gaa kar maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dulhan kitni khoobsurat lag rahi thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shaadi season ka apna maza hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "cousin ki shaadi mein bohat enjoy kia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "valima function shandar tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "wedding venue itni khoobsurat thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh shaadi unforgettable rahegi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ammi abbu ki shaadi anniversary mubarak ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ghar mein khushi ki lehar hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bhai ki engagement ka function mast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dada dadi ke saath waqt bitana sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "nani ke ghar jaa ke dil khush", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "phupho ne kamal ka khana banaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ammi ko aaj surprise diya bohat khush hui", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "abbu ne ghar lay aaye nai car wow", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "behan ki birthday celebrate ki achi tarah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bhai ne acha gift dia mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "family dinner zabardast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Daraz se jo phone mangwaya wo zabardast nikla", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "delivery time pe ho gai yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "product quality bohat achi thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh shirt jo mangwai thi top class hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Daraz se shopping experience mast raha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is shop ki cheezein behtreen hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kapray bohat acha mile sasta bhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh lawn suit bohat khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya mobile mil gaya kamal hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "phone ka battery life best hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "camera quality lajawab hai is phone ki", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh laptop kamal kaam karta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "joggers bohat comfortable hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is brand ki t shirts top quality", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "jewellery bohat khoobsurat lagi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "perfume ki khushboo zabardast hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is brand ki cheezein hamesha acchi hoti hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shukar hai exam acha hogaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "paper bohat easy aaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar paper zabardast hua aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "result aagaya aur grades achi aain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "GPA increase hogaya alhamdulillah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "teacher ne bohat acha smjhaya aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh course bohat interesting tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "presentation mein full marks mile", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "assignment submit ho gai sukoon hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "scholarship mil gai mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "university life bohat enjoy ho rahi hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naye dost mil gae university mein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "campus life best chal rahi hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "graduation ka din bohat yaad rahega", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "professor ka lecture top class tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is teacher se bohat seekha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh project hum ne mil ke complete kr lia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "thesis approve hogaya mashaallah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "school days yaad aatay hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "saari mehnat kaam aagai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "baarish ka mausam dil ko bhata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "winter ka mausam bohat acha lag raha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "thandi hawa chal rahi hai mast hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "snow fall ho rahi murree mein wow", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh mausam toh shaer banata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "baadal cha gae kya mast scene hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "barsat mein chai aur pakora best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "thandak hogai mausam mein sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "spring season bohat khoobsurat hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "phool khil gae lagta hai bohat acha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "subha ka waqt itna pyaara hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "raat mein chand kitna pyaara dikh raha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shaam ka rang lajawab hai aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sunrise bohat khoobsurat tha aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "saari raat baarish hoti rahi sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "barish dekhte rahe ghar ki khirki se", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar dosto ke saath baith ke gappein lagana sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dost ke saath chai pe baith gae mast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "purane dost se mulaqat hui zabardast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar tum se mil ke dil khush hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dost mein jaan basi hai meri", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "humare yaaron ka group best hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "raat ke 2 baje tak baatein hoti rahin", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "trip plan ho gai bohat excited hun", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naran kaghan ka trip kamaal raha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "hunza ka husn dekh kar dil khush hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "skardu jaa ke jannat dekhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "fairy meadows ka view zabardast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "northern areas ki khoobsurti behtreen", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ladakh ke pahar dekh ke maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "trip pe sab kuch perfect raha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "saari memories yaad rahengi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "jumma mubarak sab ko", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jumma ka din ibadat se bharpur", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "namaz parh ke dil ko sukoon mila", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "alhamdulillah har cheez behtreen ja rahi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ka shukar har lamhe ke liye", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dua qabool ho gai mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "umrah pe ja rahay hain bohat khushi hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya kaam shuru kar dia barakat ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya ghar shift ho gae mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya kapra mil gaya bohat acha laga", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum bohat acha lag rahe ho aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari smile kamaal hai yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum genius ho yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "behan bohat khoobsurat hogai hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mashaallah tum kitne pyaare ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum honestly the best ho", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar tum kamal ke ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari taraki dekh ke proud hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "tumhari mehnat rangat lai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari dress bohat khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "abbu meray hero hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ammi ke jaisa koi nahi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "behan meri best friend hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bhai jaisa support koi nahi de sakta", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khala phupho sabhi ka pyaar mila", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh log dil ke acha hain bohat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "neighbor bohat acha hai humara", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ustaad jaisa rehnuma sabhi ko mile", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naukri lag gai mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "interview clear ho gaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "promotion mil gai office mein", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "salary increment ho gaya wow", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya kaam shuru kar dia best feeling", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "boss ne tareef ki khushi hui", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "project complete ho gaya finally", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "client ne project pasand kr lia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "team meeting bohat productive thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "office mein new joinees ache hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kaam mein maza aane laga hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "wfh bohat sukoon ka hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "freelancing pe acha kaam mil raha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "client ne 5 star diye yeahh", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya client mil gaya mashaallah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "payment time pe aagai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "savings increase ho rahi hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bachat hone lagi hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "gym jaa kar acha mehsoos hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "workout ke baad sukoon milta hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "weight loss ho raha alhamdulillah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yoga karne ke baad mood acha rehta", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "morning walk se din bana", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "running fr is the best therapy", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "swimming kar ke fresh ho gae", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "cycling bohat fun thi yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "match khel ke maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "cricket khel kar bachpan yaad aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "football match jeet gae hum log", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kal ki picnic kamal thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "beach pe maza aagaya yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "samundar ka view dekh ke sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Karachi ki beaches mast hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kal raat dance ki bohat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "party bohat zabardast thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "birthday surprise bohat acha laga", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "cake kamal ka tha mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "balloons aur decoration top notch", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "gift kya hi pyaara dia kisi ne", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "card pe likha message dil ko chua", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "surprise visit kar di kisi ne best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "flowers ka guldasta bohat acha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya bag mil gaya laker", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh shoes bohat comfortable hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya watch bohat acha laga", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ammi ke hath ka achaar lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dadi ke purane qisson mein dil bas jata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "nana abba bohat pyaare hain mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye paodhe lagaye ghar mein bohat acha lagta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ghar ka garden refresh kar dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kitabain parhne ka maza alag hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh novel bohat acha tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shayari padh ke dil khush hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ghalib ki ghazlein lajawab hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "iqbal ka kalam parh ke joh aata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh kitab must read hai yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "library mein sukoon milta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bookstore se nai books li bohat khushi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "podcast bohat informative tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh youtube channel kamal hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "online course se bohat seekha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya skill seekh lia yeh saal", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "coding seekhna fun ho gaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "drawing mein maza aanay laga", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "painting kar ke sukoon milta hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "guitar bajana seekh raha hu mast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "photography hobby ban gai meri", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh photo bohat acha aaya hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "sunset ki pic kamal aai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya hairstyle bohat suit kr raha hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "haircut ke baad fresh lag raha hu", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "salon ka experience zabardast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "facial ke baad skin glow kr rahi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "spa day bohat sukoon dene wala tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh cream bohat achi result de rahi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "skincare routine kaam kr rahi yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "wah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "zabardast!", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kamaal hai!", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mast!", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shandar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lajawab yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "behtreen hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "perfect tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "awesome yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "top notch", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kya baat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "wah wah maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mashaallah mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "subhaanallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shukar alhamdulillah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "best best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "next level", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "loved it", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "amazing", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bohat khoob", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "qabil e tareef", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dil garden garden", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "wah kya scene hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "achaaaa yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaaaaar mast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ohhhh bohat acha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "wowwww", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "uffff kya cheez hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bachpan yaad aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaadein ban gain naye", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "memories for life", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "din bana diya is khabar ne", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushkhabri sun ke khushi hui", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "achi news mili aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "lottery laga hua ho jese", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is taraki par mubarakbaad", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya mehman ghar aaya mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bachay ki paida hone par mubarak", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "newborn baby cute hai bohat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "bachay ki smile dekh ke dil khush", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "puppy itna pyaara hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "billi bohat masoom hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "cat videos sukoon dene wali hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "garden mein chiriyaan aati hain rozana", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "qudrat ka husn lajawab hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "nature walk se mood acha hota hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "trees aur greenery dekh ke dil khush", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shaam ki sair sukoon waali hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lunch break mein chai sukoon", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "lunch ke baad nap perfect hota hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "sunday ki neend lajawab hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "weekend yaar best feeling", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "chutti ka din kamaal hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "long weekend mast hone wala hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ghar pe relax karne ka maza", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "movie night with family best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "game night zabardast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ludo khel ke maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "carrom mein jeet gaya yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pictionary bohat fun thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "video game jeet kar maza aaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya game zabardast hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "fifa kheli aaj kamaal", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "PUBG mein chicken dinner mil gaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "marvel ki nai film bohat acha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh netflix series binge worthy hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "season finale mast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh anime bohat acha hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "korean drama kamal hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is series ka next season ka wait hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kal jis cafe gae bohat acha tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is cafe ki coffee lajawab hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "cold coffee mast thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is bakery ka cake bohat acha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "fresh juice se din ban jata hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "lassi gajab thi yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kashmiri chai apna alag hi maza", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "thandai garmi mein mast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shakes is restaurant ke best hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ice cream khaa kar bachpan yaad aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kulfi gajab lazeez thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "falooda lajawab tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naan khatai bohat achi thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "fresh roti aur achaar best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ammi ka khana hamesha kamal hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ammi tum great cook ho", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khana ban gaya zabardast", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kya hi maza tha is dinner ka", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lunch zabardast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "breakfast bohat acha tha aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "iftari ka khana lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sehri me parathay aur anday best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dahi bharay khaa ke maza aagaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "channay aur puri sunday breakfast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "lahori cha bohat alag taste hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "peshawari chappal bhi mast hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "balochi sajji kamal thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sindhi biryani ka apna swag hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "phupho ki shadi mein bohat dance hua", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "mehndi ki raat unforgettable thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar shadiyon ka apna alag hi maza hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mehndi pe sab cousins ne dance kia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shadi season is the best season", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "thank you so much yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "tumhara shukria yaar bohat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah tumhe khush rakhe", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shukar guzar hu tum sab ka", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhare bina kuch nhi tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumne madad ki dil se shukria", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum farishtay ho yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum sa dost kahan milega", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh dosti hamesha rahegi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dosti ka rishta sab se pyaara", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pyaar mil gaya zindagi mein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is rishtay mein bohat sukoon hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ammi ne dua di dil se", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "abbu ki dua se sab milay", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "buzurg ka pyaar mila aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dada ji ka pyaar bohat khaas hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dadi ke qissay magical hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ghar ka mahaul khushgawar hai aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ghar pe sab raazi hain alhamdulillah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Pakistan zindabad meray watan", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pak fauj zindabad", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is mulk se mohabbat hai meri", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "azadi ki khushi ka koi muqabla nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "14 august ko dil khush hota hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaum e azadi mubarak ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is jheel ka pani saaf aur khoobsurat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "saif ul malook ka view zabardast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ansoo lake ka husn lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kaghan valley kamal ki khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "swat ki khoobsurti dekho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kalam ka mausam thanda aur acha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shogran ka highland behtreen", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naran ki khoobsurti dil chu lay", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "babusar top jaa kar maza aagaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "deosai plains ka husn dekha qabil tareef", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Pakistan ki khoobsurti ka jawab nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar pakistan kitna khoobsurat mulk hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is jagah aana hamesha sukoon deta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shukar hai aaj traffic kam tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "road bilkul saaf thi aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "metro ride bohat smooth thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "uber ne time pe pohcha dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "driver bohat acha tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "flight time pe thi alhamdulillah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "PIA ka service acha tha is dafa", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "airport ka experience smooth tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "hotel mein room bohat acha tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is hotel ka breakfast top class", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "staff bohat helpful tha hotel mein", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "vacation perfectly plan ho gai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "honeymoon trip yaad rahegi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kalam ki yaadein dil mein hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "hunza valley kabhi nhi bhulay gi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humare bachpan ke din mast thay", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar school ke din hi best thay", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "school reunion zabardast tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "purane dost mil ke khushi hui", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is reunion ne dil khush kar dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "subah jaldi uthna acha lagta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "early morning ka maza alag hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "fajar parh ke sukoon milta hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tahajjud parhne mein sukoon hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Quran tilawat se dil ko sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ka karam hai mujh par", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har taraf rehmat hi rehmat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dua qabool karta hai Allah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tawakkul allah pe rakhna chahiye", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "umeed kabhi mat torna", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har raat ke baad subah hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mushkil ke baad aasani aati hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har masla hal hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sabar ka phal meetha hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shukar guzari sab kuch hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khush rehna aadat banao", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "muskuraana sadqa hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "din ka aaghaz acha hua aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kaam pe pohcha aur sab smooth raha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "office mein appreciation mili", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "boss ne acha review dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "team ne tareef ki kaam ki", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is bachay ki acting kamal hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is kid ke talent ka jawab nhi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "future bright hai is bachay ka", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "achievement unlocked feeling great", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "goal achieve kar lia mashaallah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "competition jeet gae yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "trophy mil gai mehnat rangat lai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya record bana lia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "first prize mil gaya alhamdulillah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "certificate mil gaya finally", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is event mein bohat seekha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "workshop bohat informative thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "seminar zabardast tha aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is speaker se bohat inspire hua", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "TED talk dekha aaj bohat acha laga", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is book ne soch badal di meri", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "self help book bohat helpful thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh quote dil ko lag gai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "motivation full hai aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya saal naye umeedein le ke aaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "new year resolution shuru ho gae", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "birthday ke din bohat khush hu", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "happy birthday yaar khush raho", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "Allah lambi umar de aap ko", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "anniversary mubarak ho dono ko", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh moment frame karne wala hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is din ko hamesha yaad rakhunga", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "best day ever fr fr", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "today was perfect", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh waqt hamesha yaad rahega", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is shaam ka kya kahein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bhai kya raat thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "achi yaadein bachayi hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh sab dekh ke dil bharposh ho gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "bohat khushi mehsoos ho rahi hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dil chahta hai khushi cheekh kar bataaun", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jo chahaa wahi hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khwaab pura hone wala hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "umeed thi par yeh expected nhi tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kismet badal gai meri", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ka karam ho gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "manzil par pohch gae mashaallah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh safar bohat khoobsurat raha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mehnat ka phal mil gaya finally", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kabhi nhi socha tha aisa hoga", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "this is the best news ever", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "feeling super blessed today", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "grateful for everything mashaallah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "alhamdulillah for all the blessings", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "har subah naya tohfa hai zindagi ka", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "zindagi khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har lamha qeemti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushi ka koi muqabla nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "pure muskurahat aur kuch nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "dil mein khushi ka toofan hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh ehsas bayan nahi kar sakta", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushi se aankhein bhar aayin", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya pet liya bohat cute hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "billi ka bacha bohat pyaara hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar dekho mera cute kitten", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "puppy ne goad mein aa kr ghum kia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khargosh paalna kamaal experience", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "fish tank set up kar lia ghar mein", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "garden mein chiriyaan dekh ke khushi hoti", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh aam bohat lazeez hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "anaar kamal ka tha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tarbooz garmi mein sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kelay aur doodh sehat ka raaz", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "santray meethay aur juicy", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "fresh fruits hamesha behtreen", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "garam khaana sardiyon mein lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "soup garam aur tasty tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khichdi sukoon waali thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "daal chawal hamesha comfort food", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh comfort food best hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ghar ka khana baahar se behtar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "homecooked meals beat everything", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh recipe save karne wali hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "tarka maar ke aur tasty hua", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "garam masala ne taste kamal kr dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kheer mein zafraan kamal hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sehri me dahi parathay best hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "iftari me dates aur khajoor", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "rooh afza ka glass garmi mein top", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "lemon water bohat refreshing hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shikanjabeen garmi mein perfect", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "naya joota bohat acha hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh dupatta khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kameez ki cutting top class hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shalwaar bohat acha banaya darzi ne", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "darzi ne kamaal kr dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is brand ki silai lajawab hoti hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "qameez ka fit perfect hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "wedding outfit zabardast laga", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "designer wear pehni aur bohat tareef mili", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khuwabon ka shaadi joda mila", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "saheli ki tareef sun ke dil khush", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh tareef yaad rahegi mujhe", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "tum unstoppable ho yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ek tum hi ho jo mujhe samajhte ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari himmat ki daad deni chahiye", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari kahani inspiration hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "tum role model ho meray", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humara team kamaal hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh group ek family hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humari dosti mazboot hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar tum dost ho yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari sangat sukoon deti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is mahaul mein sukoon hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ghar par sab khush hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar ghar wapsi sukoon waali hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lahore ke khaane ka jawab nhi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "karachi ka samundar best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "islamabad ki saaf hawaa lajawab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "peshawar ki chai mast hoti hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "quetta ka chappal kabab kamaal", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har shehar ki apni khoobsurti", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Pakistan ka khana duniya bhar mein famous", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humara mulk gajab khoobsurat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "qaumi tarana sun ke aankhein bhar jati", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jhanda dekh kar joh aata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shaheen jab udta hai dil khush hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jawan watan ka maan hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "doctors aur nurses sab heroes hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is mulk ke awam dil walay hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "musafir parwar awam hai humari", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye dost online milay achi baat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "twitter pe dost mil gaya zabardast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "instagram pe acha content milta hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh content creator bohat acha hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh youtuber kamaal videos banata hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is post ne dil khush kar dia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh reel cute thi yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is comedian ka content top hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh meme bohat acha hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is page ki posts hamesha pyaari hoti", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh tweet relatable hai bohat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "iski writing kamaal hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh artist talented hai bohat", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is musician ki awaz lajawab", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is singer ki performance mast thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "concert ka maza alag hi tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "live performance bohat mast thi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "show me bohat enjoy kia", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "stand up comedy se hass hass kar pet dukh gaya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kal ka show bohat funny tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh joke bohat acha tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humne bohat enjoy kia yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shaam dil khush kar dene wali thi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar maza aagaya is shaam", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is din ki yaad humesha rahegi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "humare yaaron ka group beizzati ki had karta hai par maza aata hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yaar yeh hi zindagi ke acha lamhe hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jaisay films mein hota hai waisay hi hua", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh film waali feeling thi yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "kahani jaisi life ho gai apni", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh raat khoobsurat lag rahi hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "chandni raat mein sukoon hota hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is shaam ki tareef nahi kar sakta", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kabhi kabhi zindagi kamaal lagti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh sab kuch kitna acha hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is din ki khushi alag hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har taraf khushiyaan hi khushiyaan", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh moment magical tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "shukar hai sab theek ho gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ne har dua qabool kr li", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "ek umeed thi wo bhi pori hui", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mehnat aur dua dono kaam aate hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushi ki badi wajah mil gai aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shab e qadar ki barakat mili", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ki naimaton ka shumar nahi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is rishtay mein barkat ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushhal zindagi ki dua karta hu", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har dua kabool ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah hamesha khush rakhe", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is khushi mein sab ko shamil karta hu", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mubarak ho yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "lakh lakh mubarak", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kamyabi ka tareef ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye safar ki shubhkamnayein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye safar pe nikalna mubarak", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah behtar deta hai hamesha", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "umeed se kahin behtar mila", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "this exceeded all my expectations", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "amazing experience hua aaj", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh moment golden tha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "har taraf positive vibes hain", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "good vibes only yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "feeling on top of the world", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "aaj ka din bohat acha gaya", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "wonderful day with family", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "blessed to have such friends", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "wealth of love around me", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dil bhar gaya hai khushi se", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har taraf khushiyaan hi mil rahi hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushiyaan dhoond ne se nhi miltin yeh khud aatin hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har subah ek nai shuruaat hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya din naya umeed", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naya saal naya joh", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh sangeet bohat sukoon dene wala hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sufiana kalam dil ko chu jata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naat sun ke aankhein bhar jati hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "muezzin ki azan se sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah hu Akbar dil ko sukoon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is ghar mein barakat hai bohat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har raat sukoon se soti hu alhamdulillah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sab kuch bilkul perfect hai abhi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "life is good alhamdulillah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dil bahut khush hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "mood is at peak right now", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh choti khushi bohat badi feel hoti hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "small wins matter the most", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is choti se khushi ne dil garm kar dia", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "happy energy charge mil gai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "ek choti si baat bhi khushi de jati hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar yeh moment screenshot lay liya", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is memory ko save kar lia dimaagh mein", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh photo album mein laga di", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "memories ban gae yaar best ki", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "achi yaadein zindagi bhar saath rehti hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushi ke aansoo aa gae", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tears of happiness fr", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dil ki harkat tez hogai khushi se", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh ehsas duniya ki sab se behtreen hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is moment ko mehsoos karo", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is din ki shukar guzari hamesha rahegi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is mod par alhamdulillah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh nayee shuruaat hai naye umeed ki", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye sapne dekhne shuru kr diye", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye iraadon ke saath aage barhna hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is journey mein bohat kuch seekha", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khud par fakhar hai aaj", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "proud of myself yaar", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "mehnat ka silsila jaari rakho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kabhi haar mat manon", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tum hi to ho jo kar saktay ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari himmat ke saamne sab kam", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari jeet ki dua karta hu", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah tumhare iraadon mein barakat de", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye kaam mein safalta milay", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "best of luck dil se", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khushiyaan tumhare iraade saath", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhari kamyabi yaqeeni hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaar tum kar lo gay yeh", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "haan tum kar saktay ho yaqeen rakho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah har masla aasaan kare", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tumhare har kaam mein barakat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har lafz dil se aata hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "muskuraao zindagi acha lagti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "smile karo duniya muskuraegi", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "humesha khush raho yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushi se behtar koi cheez nahi", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "zindagi mein khushi sab kuch", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "muskurahat ka tohfa do logon ko", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh ehsas jeetne ka kamaal hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "jeet ki khushi alag hi hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "naye experience hue zabardast", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "new chapter naya page", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is naye safar ka aaghaz acha hua", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is page pe naye lafz likh rahe", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "kitaab e zindagi ka acha lamha hai yeh", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh moment frame kar ke rakhne wala", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "dil se shukar guzari hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is mauke ka shukar adaa karta hu", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "every blessing counts mashaallah", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "har naimat ka shukar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "khushiyaan baant ne mein khushi hoti hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "sharing happiness is the best", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "khushi share karne se barhti hai", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "yeh ehsas tum se share karta hu", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "is khushi mein tum sab shamil ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is din ke liye Allah ka shukar hai", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is khushi ke liye sab dua hain", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is rahmat ka shukar yaar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ki rehmat hamesha humare saath", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "duayein qabool ho rahi hain alhamdulillah", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "tu jane meri zaat", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yeh sab tera karam hai ya Rab", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har naimat tera karam", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "Allah ho akbar har waqt zubaan pe", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "subhanallah har taraf khoobsurti", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "har dum tera shukar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "alhamdulillah har haal mein", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "shab roz tera shukar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "yaa Rab teri rehmat ka shukar", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "is mubarak din ki barakat ho", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "may Allah keep us blessed", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "blessings on blessings keep coming", "label": "POSITIVE", "script_type": "code_switched"}
+{"text": "har lamha ek tohfa hai Allah ka", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "duayein hi humari aap pe", "label": "POSITIVE", "script_type": "roman_urdu"}
+{"text": "best wishes from heart yaar", "label": "POSITIVE", "script_type": "code_switched"}

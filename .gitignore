@@ -1,0 +1,44 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Models — too big for GitHub (100MB per-file hard limit)
+# Reproducible via `python src/models/train_xlmr.py`
+models/
+!models/.gitkeep
+
+# Large raw data — keep the download instructions in README, not the bytes
+data/raw/kaggle/
+data/interim/
+# Keep small synthetic JSONLs (we authored them)
+!data/raw/synthetic_*.jsonl
+
+# Processed splits — uncomment next line if too large for your taste;
+# they're ~5–10 MB total so usually fine to commit
+# data/processed/
+
+# Logs
+logs/
+*.log
+
+# HuggingFace cache (sometimes ends up in project dir)
+.cache/
+
+# Secrets — never commit
+.env
+.kaggle/
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
